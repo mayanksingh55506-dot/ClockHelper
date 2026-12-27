@@ -207,7 +207,7 @@ public class CommandReceiver extends BroadcastReceiver {
                     }
                 }
             }
-        } catch (SecurityException | RuntimeException e) {
+        } catch (RuntimeException e) {
             Log.w(TAG, "Unable to read active SIM phone accounts: " + e.getMessage());
         }
         return list;
